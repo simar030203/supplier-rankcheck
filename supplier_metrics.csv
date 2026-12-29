@@ -1,0 +1,6 @@
+supplier,orders,on_time_pct,fill_pct,price_index,received,defective,defect_ppm,ontime_pts,quality_pts,fill_pts,price_pts
+Apex Components,48,97.92,100.0,109.23,62000,75,1209.68,100.0,94.6,100.0,0.0
+Bharat Precision,48,97.92,99.66,100.04,72806,300,4120.54,100.0,59.81,78.06,49.05
+Crown Metals,48,81.25,98.65,90.51,54687,499,9124.65,27.27,0.0,12.85,100.0
+Deccan Auto Parts,48,87.5,98.45,104.8,58044,44,758.05,54.55,100.0,0.0,23.65
+Everest Engineering,48,75.0,99.62,95.43,60749,311,5119.43,0.0,47.87,75.62,73.72
